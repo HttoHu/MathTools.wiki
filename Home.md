@@ -23,7 +23,7 @@ void Htto::Show::FractionInit()
 	Htto::Fraction fra3("3/4");//但是也没说不可以
 	Htto::Fraction fra4("3@3+1/4@2+@3");//这里@相当于根号,当然注意它只作用于一个数字也就是说@2+1是根号2加一而不是根号3
 	std::cout << (fra4 + fra + fra3 + fra2).ToString()<<std::endl;
-	std::cout << (fra4 + fra + fra3 + fra2).GetFloatValue();//GetFloatValue()将一个Fraction以浮点数形式输出.
+	std::cout << (fra4 + fra + fra3 + fra2).get_float_value();//get_float_value()将一个Fraction以浮点数形式输出.
 /* 结果:
 (119@3+236@2+20/20@3+80@2)
 3.78857
@@ -33,7 +33,13 @@ void Htto::Show::FractionInit()
 }
 ```
 ### 其他操作
-Fraction有一些基本的操作:
+Fraction有一些基本的操作:<br \>
+fraction为Fraction创造的一个对象.
 *fraction.get_sqrt_value();get_sqrt_value();返回自身的平方根;
 *fraction.numsqrt(); 把自己变成自己的平方根
-*fraction.
+*fraction.reciprocal();自己变成倒数
+*fraction.get_reciprocal();返回倒数.
+*fraction.simplification();自身化简一下(目前只能处理简单情况,带根号后化简可能会失效)
+*fraction.get_float_value();返回一个浮点数,浮点数是fraction的值.
+*+-*/不要说的了吧
+
