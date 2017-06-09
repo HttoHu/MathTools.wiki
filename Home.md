@@ -12,9 +12,9 @@ if(a==Fraction("1"))
 ## Fraction 类
 Fraction 类是分数类 ,当初为了编写它花了不少功夫,其间我找到了大量bug,现在我做了大量的测试,应该比较安全. <br />
 好吧让我们开始吧
-Fraction类使用之前需要包含"fraction.h# "这个头文件.Fraction类输入名称空间Htto
+Fraction类使用之前需要包含"fraction.h"这个头文件.Fraction类输入名称空间Htto
 ### 构造
-Fraction类我一般这样构造下面我们看一段代码
+下面我们看一段代码
 ``` C++
 void Htto::Show::FractionInit()
 {
@@ -33,13 +33,13 @@ void Htto::Show::FractionInit()
 }
 ```
 ### 其他操作
-Fraction有一些基本的操作:<br \>
+Fraction有一些基本的操作:<br />
 fraction为Fraction创造的一个对象.
-*fraction.get_sqrt_value();get_sqrt_value();返回自身的平方根;
-*fraction.numsqrt(); 把自己变成自己的平方根
-*fraction.reciprocal();自己变成倒数
-*fraction.get_reciprocal();返回倒数.
-*fraction.simplification();自身化简一下(目前只能处理简单情况,带根号后化简可能会失效)
-*fraction.get_float_value();返回一个浮点数,浮点数是fraction的值.
-*+-*/不要说的了吧
+* fraction.get_sqrt_value();get_sqrt_value();返回自身的平方根;
+* fraction.numsqrt(); 把自己变成自己的平方根
+* fraction.reciprocal();自己变成倒数
+* fraction.get_reciprocal();返回倒数.
+* fraction.simplification();自身化简一下(目前只能处理简单情况,带根号后化简可能会失效)
+* fraction.get_float_value();返回一个浮点数,浮点数是fraction的值.
+* +-*/不要说的了吧
 
