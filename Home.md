@@ -37,6 +37,7 @@ Fraction有一些基本的操作:<br />
 fraction为Fraction创造的一个对象.
 * fraction.get_sqrt_value();get_sqrt_value();返回自身的平方根;
 * fraction.numsqrt(); 把自己变成自己的平方根
+* fraction.get_numsqrt(); 获得自己的平方根,不改变自己的值.
 * fraction.reciprocal();自己变成倒数
 * fraction.get_reciprocal();返回倒数.
 * fraction.simplification();自身化简一下(目前只能处理简单情况,带根号后化简可能会失效)
